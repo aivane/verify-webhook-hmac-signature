@@ -1,0 +1,26 @@
+{
+  "name": "verify-webhook-hmac-signature",
+  "version": "0.1.0",
+  "description": "Sign and verify HMAC-SHA256 webhook payloads with a timestamp, tolerance window and constant-time comparison.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "webhook": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "webhook",
+    "hmac",
+    "signature-verification",
+    "kyc",
+    "ekyc",
+    "security",
+    "identity-verification"
+  ],
+  "license": "MIT"
+}
